@@ -1,0 +1,9 @@
+# Dependencias del agente TecnoCell Cañete para el Python disponible (3.15.2).
+mcp[cli]<2
+mysql-connector-python==26.10.0
+requests==2.34.2
+python-dotenv==1.2.4
+google-genai==3.6.1
+fastapi==0.165.0
+uvicorn==0.54.0
+httpx==0.29.0
